@@ -1,0 +1,30 @@
+<p class="text-green-600 text-center mb-4">
+  <%= notice %>
+</p>
+
+<% content_for :title, "Quotes" %>
+
+<div class="min-h-screen flex items-center justify-center bg-gray-100 px-4">
+  <div class="max-w-xl w-full bg-white rounded-2xl shadow-lg p-8 text-center">
+
+    <h1 class="text-4xl font-bold text-blue-600 mb-6">
+      Quote of the Day
+    </h1>
+
+    <p class="text-xl font-semibold italic text-gray-800 mb-4">
+      “<%= @quote_of_the_day.title %>”
+    </p>
+
+    <p class="text-gray-500 mb-8">
+      <%= Date.current.strftime("%A, %d %B %Y") %>
+    </p>
+    <button
+  onclick="window.location.reload()"
+   class ="inline-block bg-blue-600 text-white px-6 py-2 rounded-lg hover:bg-blue-700 transition">
+   New Quote
+</button>
+
+    
+
+  </div>
+</div>
